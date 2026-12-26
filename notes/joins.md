@@ -274,8 +274,6 @@ Whenever you feel stuck, **draw** the tables, **imagine the relationships**, and
 
 And remember: learning SQL is like learning a new language — the more you **speak in joins**, the better you’ll get at solving real-world data problems.
 
----
-
 👣 Up Next: Let’s explore the difference between **Functions and Stored Procedures**!
 
 👉 [Functions vs Stored Procedures](functionsvsstoredproc.md)
