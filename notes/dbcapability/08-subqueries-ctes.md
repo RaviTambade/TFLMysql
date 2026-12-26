@@ -1,4 +1,4 @@
-# **Database Capability – 09**
+# **Database Capability – 08**
 
 ## **SQL Subqueries and Common Table Expressions (CTEs)**
 

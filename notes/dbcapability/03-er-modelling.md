@@ -1,6 +1,6 @@
 # **🌱 Transflower Mentor Session Notes**
 
-# **Database Capability – 04: Entity Relationship (ER) Modeling**
+# **Database Capability – 03: Entity Relationship (ER) Modeling**
 
 TAP | Database Engineering | Design Before Development | Mentor: Ravi Sir
 
@@ -557,23 +557,3 @@ Submit assessment
 **A good developer writes SQL. A good software engineer understands the data model behind the SQL.**
 
 Today's learning outcome: Students should be able to transform business requirements into an Entity Relationship Model and convert that model into relational database tables.
-
-## **Next TAP Learning Milestone**
-
-Next session
-
-# **Database Capability – 05**
-
-**Database Constraints, Indexes and Query Performance**
-
-Topics:
-
-1. PRIMARY KEY and UNIQUE constraints.
-2. FOREIGN KEY and referential integrity.
-3. NOT NULL, DEFAULT and CHECK constraints.
-4. Clustered and non-clustered index concepts.
-5. B-Tree index fundamentals.
-6. Query execution plans.
-7. Database performance optimization.
-
-**Learning objective:** Move from designing a correct database to building a reliable and efficient database.

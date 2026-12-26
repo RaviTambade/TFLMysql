@@ -1,6 +1,6 @@
 # **🌱 Transflower Mentor Session Notes**
 
-## **Database Capability – 13: Database Architecture, Replication and Scalability**
+## **Database Capability – 20: Database Architecture, Replication and Scalability**
 
 **TAP | Database Engineering | Design Before Development | Mentor: Ravi Sir**
 
@@ -790,25 +790,4 @@ A professional software engineer should not immediately introduce complex infras
 
 **Do not scale because technology is exciting. Scale because the business needs it.**
 
-## **19. Next TAP learning milestone**
 
-**Database Capability – 14: NoSQL Databases and Polyglot Persistence**
-
-Upcoming topics:
-
-- Relational databases vs NoSQL databases.
-- Document databases.
-- Key-value databases.
-- Column-family databases.
-- Graph databases.
-- MongoDB fundamentals.
-- Document modeling.
-- Choosing SQL or NoSQL for a business problem.
-- Polyglot persistence in modern applications.
-- Combining MySQL and MongoDB in an application architecture.
-
-**Business question for the next session:**
-
-*"Should every type of business information in TFLCoMentor be stored in relational tables, or are there situations where a document database makes more sense?"*
-
-That question takes us from relational database engineering to modern data architecture.

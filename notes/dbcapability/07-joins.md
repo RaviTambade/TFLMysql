@@ -1,4 +1,4 @@
-# **Database Capability – 08**
+# **Database Capability – 07**
 
 ## **SQL Joins and Advanced Reporting**
 

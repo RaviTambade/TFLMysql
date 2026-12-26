@@ -1,4 +1,4 @@
-# **Database Capability – 14: NoSQL Databases and Polyglot Persistence**
+# **Database Capability – 19: NoSQL Databases and Polyglot Persistence**
 
 **Transflower Mentor Session | TAP Employability Series**
 

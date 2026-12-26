@@ -1,6 +1,6 @@
 # **🌱 Transflower Mentor Session Notes**
 
-## **Database Capability – 10: Database Security, Users and Permissions**
+## **Database Capability – 17: Database Security, Users and Permissions**
 
 **TAP | Database Engineering | Design Before Development | Mentor: Ravi Sir**
 
@@ -568,25 +568,3 @@ Security is not a feature added at the end. It is a design responsibility from t
 Remember:
 
 > A well-designed system does not merely decide what users can do. It also ensures what they cannot do.
-
-## **16. Next TAP learning milestone**
-
-**Database Capability – 11: Database Backup, Restore and Recovery**
-
-Upcoming topics:
-
-- Why database backups matter.
-- Logical and physical backups.
-- MySQL `mysqldump`.
-- Restoring databases.
-- Full and incremental backup concepts.
-- Point-in-time recovery and binary logs.
-- Backup scheduling.
-- Disaster recovery planning.
-- Protecting TFLCoMentor business data.
-
-**Business question for the next session:**
-
-*"What happens to Transflower's student attendance, assessments and learning history if the database server crashes tomorrow?"*
-
-That question takes us from database security to database reliability and recovery.

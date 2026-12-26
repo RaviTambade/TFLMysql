@@ -1,6 +1,6 @@
 # **🌱 Transflower Mentor Session Notes**
 
-# **Database Capability – 03: SQL Querying and Data Manipulation**
+# **Database Capability – 04: SQL Querying and Data Manipulation**
 
 TAP | Foundation Module | Database Engineering | Mentor: Ravi Sir
 
@@ -460,23 +460,3 @@ Submit assessment
 > A good software engineer understands the business question, identifies the relevant data and writes the query that produces the correct answer.
 
 **Today's learning outcome:** Students should be able to write SELECT, INSERT, UPDATE, DELETE, WHERE, ORDER BY, GROUP BY, HAVING, JOIN and subqueries.
-
-## **Next TAP Learning Milestone**
-
-Next session
-
-# **Database Capability – 04**
-
-**Advanced SQL, Views, Indexes, Stored Procedures and Transactions**
-
-Topics:
-
-1. Views and reusable queries.
-2. Indexes and database performance.
-3. Stored procedures.
-4. Functions and triggers.
-5. ACID properties.
-6. COMMIT and ROLLBACK.
-7. Transaction management in e-commerce applications.
-
-**Learning objective:** Move from writing SQL queries to understanding how databases support reliable, high-performance business applications.

@@ -1,6 +1,6 @@
 # **🌱 Transflower Mentor Session Notes**
 
-## **Database Capability – 11: Database Backup, Restore and Recovery**
+## **Database Capability – 18: Database Backup, Restore and Recovery**
 
 **TAP | Database Engineering | Design Before Development | Mentor: Ravi Sir**
 
@@ -616,25 +616,3 @@ Software engineering is not complete when the application works. We must also as
 - Have we tested the process?
 
 **Build the application. Protect its data. Prove that it can recover.**
-
-## **15. Next TAP learning milestone**
-
-**Database Capability – 12: Database Performance Optimization and Query Tuning**
-
-Upcoming topics:
-
-- Understanding slow SQL queries.
-- MySQL EXPLAIN and EXPLAIN ANALYZE.
-- Index selection and composite indexes.
-- Query execution plans.
-- Avoiding full table scans.
-- Join optimization.
-- Pagination and large datasets.
-- Connection pooling.
-- Database performance monitoring.
-
-**Business question for the next session:**
-
-*"What happens when TFLCoMentor grows from 40 students to 4,000 students? Will our attendance queries and dashboards still respond quickly?"*
-
-That question takes us from database reliability to database performance engineering.

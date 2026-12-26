@@ -1,4 +1,4 @@
-# **Database Capability – 10**
+# **Database Capability – 9**
 
 ## **Database Normalization: 1NF, 2NF, 3NF and Denormalization**
 

@@ -1,6 +1,6 @@
 # **🌱 Transflower Mentor Session Notes**
 
-## **Database Capability – 08: Stored Procedures and Functions**
+## **Database Capability – 12: Stored Procedures and Functions**
 
 **TAP | Database Engineering | MySQL | Design Before Development | Mentor: Ravi Sir**
 
@@ -661,17 +661,3 @@ As software engineers, we must learn to recognize repeated operations and design
 
 **Don't repeat SQL everywhere. Understand the business operation, identify the right abstraction, and implement it in the right layer.**
 
-### **Next learning milestone**
-
-**Database Capability – 09: Database Triggers and Events**
-
-We will explore:
-
-- What is a database trigger?
-- BEFORE INSERT and AFTER INSERT.
-- BEFORE UPDATE and AFTER UPDATE.
-- Automatic audit logging.
-- MySQL scheduled events.
-- Where triggers fit into TFLCoMentor.
-
-*Our next business question: When attendance is inserted into the database, can the database automatically create an audit record without the application explicitly requesting it?*

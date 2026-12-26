@@ -31,10 +31,6 @@ Relational database design is the process of organizing business information int
 
 Consider an online shopping application.
 
-[Typed Query Builders: Kysely vs. Drizzle](https://images.openai.com/static-rsc-4/Ffk1VjdPmM9EdA-cL6IEstQcVFRrL4tVm2xSAbBzYZdzmtwdqUqms1seopl661g7Ya5zaEpLOWhqniMhAB7oOUQZXOO7kXvVCYcoiN_z3C-kO4vhnb0KZt6oYopGV3kzaL765zf3HayaANueyAgeCzczGihZDlCvkGE0DA_8_Xs?purpose=inline)
-
-[marmelab.com](https://marmelab.com/blog/2025/06/26/kysely-vs-drizzle.html?utm_source=chatgpt.com)
-
 The application has different business entities:
 
 ```plaintext

@@ -1,4 +1,4 @@
-# **Database Capability – 07**
+# **Database Capability – 06**
 
 ## **SQL Aggregation and Grouping: COUNT, SUM, AVG, MIN, MAX, GROUP BY and HAVING**
 

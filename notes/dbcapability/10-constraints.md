@@ -1,6 +1,6 @@
 # **🌱 Transflower Mentor Session Notes**
 
-# **Database Capability – 05: Database Constraints**
+# **Database Capability – 10: Database Constraints**
 
 **TAP | Database Engineering | Design Before Development | Mentor: Ravi Sir**
 

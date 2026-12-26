@@ -1,6 +1,6 @@
 # **🌱 Transflower Mentor Session Notes**
 
-## **Database Capability – 12: Database Performance Optimization and Query Tuning**
+## **Database Capability – 15: Database Performance Optimization and Query Tuning**
 
 **TAP | Database Engineering | Design Before Development | Mentor: Ravi Sir**
 
@@ -726,25 +726,3 @@ Also ask:
 - Can the system still perform under load?
 
 **First make it correct. Then make it measurable. Finally, make it efficient.**
-
-## **17. Next TAP learning milestone**
-
-**Database Capability – 13: Database Architecture, Replication and Scalability**
-
-Upcoming topics:
-
-- Database server architecture.
-- Primary and replica databases.
-- MySQL replication fundamentals.
-- Read/write separation.
-- High availability concepts.
-- Database sharding.
-- Horizontal vs vertical scaling.
-- Database scalability in cloud applications.
-- Designing a database architecture for growing TFLCoMentor workloads.
-
-**Business question for the next session:**
-
-*"What happens when thousands of students, mentors and administrators use TFLCoMentor simultaneously? Should every request depend on one database server?"*
-
-That question takes us from query optimization to database architecture and scalability.

@@ -517,17 +517,3 @@ The underlying data remains the same, but the way we present it changes.
 **A database view provides a reusable window into business data.**
 
 As software engineers, we should learn to separate how data is stored from how data is presented.
-
-### **Next learning milestone**
-
-**Database Capability – 08: Stored Procedures and Functions**
-
-We will explore:
-
-- What is a stored procedure?
-- What is a database function?
-- Parameters: IN, OUT and INOUT.
-- Reusable business operations in MySQL.
-- Calling stored procedures from ASP.NET Core.
-
-*Our next business question: Can we ask the database to execute a complete attendance-report operation using one reusable command?*

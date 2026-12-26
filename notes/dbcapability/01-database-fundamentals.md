@@ -27,9 +27,6 @@ We need a systematic way to store, organize, relate, retrieve and protect busine
 
 **That is why we need a Database Management System (DBMS).**
 
-[Data Modelling For Beginners - The Data School](https://images.openai.com/static-rsc-4/fvAbbHHCCbhE2Y5znmL1TGpgbQXNnmX_23KAVV5egBZxYki-i11m0cMkjA1dDxXXnskW1xu2ggwlWq23fY4CitrrjCZmN6iDHUqFEYw6Kyl40jUXS6r7xSlsnFNQUW3TUShR4GvzsmarCeVffnGUer3IfcsGDukJGgwsbWM9_mg?purpose=inline)
-
-[thedataschool.co.uk](https://www.thedataschool.co.uk/rosh-khan/data-modelling-for-beginners/?utm_source=chatgpt.com)
 
 A database is not merely a collection of files. It is a structured environment for managing business facts and relationships.
 

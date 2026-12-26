@@ -1,6 +1,6 @@
 # **🌱 Transflower Mentor Session Notes**
 
-## **Database Capability – 09: Database Triggers and Events**
+## **Database Capability – 16: Database Triggers and Events**
 
 **TAP | Database Engineering | Design Before Development | Mentor: Ravi Sir**
 
@@ -708,23 +708,3 @@ But engineering is about responsibility, not just automation.
 
 The goal is not to write more SQL. The goal is to build reliable software.
 
-## **16. Next TAP learning milestone**
-
-**Database Capability – 10: Database Security, Users and Permissions**
-
-Upcoming topics:
-
-- MySQL users and roles.
-- CREATE USER and GRANT.
-- REVOKE and least privilege.
-- Database authentication.
-- Application connection security.
-- SQL injection prevention.
-- Prepared statements and parameterized queries.
-- Securing the TFLCoMentor database.
-
-**Business question for the next session:**
-
-*"Should every developer, mentor, student and application component have unrestricted access to the entire TFLCoMentor database?"*
-
-That question takes us from database engineering to database security.
